@@ -69,3 +69,7 @@ Phaser 4 renders the isometric archipelago and perspective runner. TypeScript mo
 Progress belongs to the current browser and origin; localhost and the public site have separate saves. Unreadable data is preserved until an explicit fresh start. Storage failures switch to session-only play. Up to 30 minutes of settlement time catches up after absence.
 
 MIT licensed; dependency licenses remain their own. Private learner context and local credentials are excluded from Git and deployment uploads.
+
+## More tools at SimiForge
+
+Island Rush is one of the free, open-source releases from [SimiForge](https://simiforge.whop.site), Samuel Simiyu's studio for developer tools, UI kits and themes. If you want to host browser games of your own, JoyGrid there is a self-hosted PHP CMS for running a browser-game arcade.
